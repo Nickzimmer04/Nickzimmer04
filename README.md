@@ -46,9 +46,8 @@ Desenvolvimento de uma página web para uma agência criativa fictícia, com foc
 O projeto utiliza HTML5 para estruturar o conteúdo e CSS3 para estilização dos elementos, explorando organização visual, identidade estética e composição de uma página web.
 
 A proposta foi exercitar habilidades de desenvolvimento Frontend, trabalhando a criatividade na construção de interfaces e a transformação de uma ideia em uma experiência visual para o usuário.
-
 **Tecnologias:** HTML5 e CSS3.
-### Projeto 3 — Agência Criativa Web com Sass
+#Projeto 2.1 — Agência Criativa Web com Sass
 Evolução do projeto de agência criativa, aplicando Sass como pré-processador CSS para aprimorar a organização e a manutenção dos estilos da aplicação.
 
 O desenvolvimento permitiu explorar recursos de organização de código, reutilização de estilos e estruturação de folhas de estilo, tornando o processo de desenvolvimento Frontend mais organizado e escalável.
@@ -56,6 +55,16 @@ O desenvolvimento permitiu explorar recursos de organização de código, reutil
 O projeto demonstra minha capacidade de evoluir soluções existentes, experimentar novas ferramentas e aprimorar a qualidade visual e estrutural de interfaces web.
 
 **Tecnologias:** HTML5, CSS3 e Sass.
+
+### Projeto 3 - Projeto Final Python - Pokédex
+
+Desenvolvimento de uma API RESTful para consulta e gerenciamento de dados de Pokémon, utilizando Python e FastAPI, com integração à PokéAPI para obtenção de informações como nome, tipo, atributos e imagens dos Pokémon.
+
+O projeto explora a criação de endpoints, operações CRUD, integração com APIs externas, persistência de dados com SQLAlchemy e PostgreSQL, paginação, tratamento de erros e testes automatizados. Também inclui containerização com Docker e Docker Compose e deploy na plataforma Render.
+
+A aplicação demonstra conhecimentos em desenvolvimento Back-End, construção de APIs RESTful, integração de serviços externos, banco de dados, testes e boas práticas de desenvolvimento.
+
+Tecnologias: Python, FastAPI, SQLAlchemy, PostgreSQL, Pytest, Docker, Docker Compose e Render.
 
 ### Projeto 4 — Cadastro de Pessoas
 Desenvolvimento de uma aplicação web para cadastro e gerenciamento de informações de pessoas, utilizando JavaScript para implementar a lógica e a interação com os elementos da interface.
@@ -130,7 +139,7 @@ The goal was to strengthen Frontend development skills by applying creativity to
 
 **Technologies:** HTML5 and CSS3.
 
-### Project 3 — Creative Agency Website with Sass
+### Project 2.1 — Creative Agency Website with Sass
 
 An improved version of the creative agency project, incorporating Sass as a CSS preprocessor to enhance the organization and maintainability of the application's styles.
 
@@ -139,6 +148,15 @@ The development process involved exploring code organization, style reusability,
 This project demonstrates my ability to improve existing solutions, experiment with new tools, and enhance the visual quality and structure of web interfaces.
 
 **Technologies:** HTML5, CSS3, and Sass.
+
+### Project 3 Final Project — Pokédex API
+Development of a RESTful API for retrieving and managing Pokémon data, using Python and FastAPI, integrated with the PokéAPI to retrieve information such as Pokémon names, types, attributes, and images.
+
+The project explores endpoint creation, CRUD operations, external API integration, data persistence with SQLAlchemy and PostgreSQL, pagination, error handling, and automated testing. It also includes containerization with Docker and Docker Compose, as well as deployment on Render.
+
+The application demonstrates knowledge of Back-End development, RESTful API design, external service integration, database management, testing, and software development best practices.
+
+Technologies: Python, FastAPI, SQLAlchemy, PostgreSQL, Pytest, Docker, Docker Compose, and Render.
 
 ### Project 4 — People Registration Application
 
